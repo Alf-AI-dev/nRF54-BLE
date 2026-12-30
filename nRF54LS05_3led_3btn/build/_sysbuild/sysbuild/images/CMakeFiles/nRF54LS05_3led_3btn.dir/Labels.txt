@@ -1,0 +1,13 @@
+# Target labels
+ nRF54LS05_3led_3btn
+# Source files and their labels
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn-complete.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-build.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-configure.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-download.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-install.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-mkdir.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-patch.rule
+/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-update.rule

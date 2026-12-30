@@ -1,0 +1,7 @@
+default: nRF54LS05_3led_3btn
+build_dir: /Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build
+domains:
+  - name: nRF54LS05_3led_3btn
+    build_dir: /Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/nRF54LS05_3led_3btn
+flash_order:
+  - nRF54LS05_3led_3btn

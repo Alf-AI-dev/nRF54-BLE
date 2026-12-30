@@ -1,0 +1,55 @@
+cmake:
+  application:
+    configuration-dir: '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn'
+    source-dir: '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn'
+  board:
+    name: 'nrf54ls05dk'
+    path:
+     - '/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk'
+    qualifiers: 'nrf54ls05b/cpuapp'
+    revision: '0.2.0'
+  devicetree:
+    bindings-dirs:
+     - '/opt/nordic/ncs/v3.4.3/nrf/dts/bindings'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/bindings'
+    files:
+     - '/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk/nrf54ls05dk_nrf54ls05b_cpuapp.dts'
+     - '/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk/nrf54ls05dk_nrf54ls05b_cpuapp_0_2_0.overlay'
+    include-dirs:
+     - '/opt/nordic/ncs/v3.4.3/nrf/include'
+     - '/opt/nordic/ncs/v3.4.3/nrf/dts/common'
+     - '/opt/nordic/ncs/v3.4.3/nrf/dts/riscv'
+     - '/opt/nordic/ncs/v3.4.3/nrf/dts/arm'
+     - '/opt/nordic/ncs/v3.4.3/nrf/dts'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/include'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/include/zephyr'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/common'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/vendor'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/rx'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/x86'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/xtensa'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/sparc'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/riscv'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/posix'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/arm64'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/arm'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts/arc'
+     - '/opt/nordic/ncs/v3.4.3/zephyr/dts'
+  kconfig:
+    files:
+     - '/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk/nrf54ls05dk_nrf54ls05b_cpuapp_defconfig'
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/prj.conf'
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/nRF54LS05_3led_3btn/zephyr/misc/generated/extra_kconfig_options.conf'
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/nRF54LS05_3led_3btn/zephyr/.config.sysbuild'
+    user-files:
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/opt/nordic/ncs/toolchains/fa36dcc52a/opt/zephyr-sdk'
+  vendor-specific:
+    nordic:
+      svdfile: ''
+  zephyr:
+    version: '4.4.2'
+    zephyr-base: '/opt/nordic/ncs/v3.4.3/zephyr'
+version: '0.1.0'

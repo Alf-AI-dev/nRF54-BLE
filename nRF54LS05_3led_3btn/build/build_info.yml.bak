@@ -1,0 +1,26 @@
+cmake:
+  application:
+    source-dir: '/opt/nordic/ncs/v3.4.3/zephyr/share/sysbuild'
+  board:
+    name: 'nrf54ls05dk'
+    path:
+     - '/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk'
+    qualifiers: 'nrf54ls05b/cpuapp'
+    revision: '0.2.0'
+  images:
+   - name: 'nRF54LS05_3led_3btn'
+     source-dir: '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn'
+     type: 'MAIN'
+  kconfig:
+    files:
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/empty.conf'
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/empty.conf'
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/empty.conf'
+    user-files:
+     - '/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/empty.conf'
+  sysbuild: 'true'
+version: '0.1.0'
+west:
+  command: '/opt/nordic/ncs/toolchains/fa36dcc52a/bin/west build --build-dir /Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build /Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn --pristine --board nrf54ls05dk@0.2.0/nrf54ls05b/cpuapp -- -DDEBUG_THREAD_INFO=On -DCONFIG_DEBUG_THREAD_INFO=y -DnRF54LS05_3led_3btn_DEBUG_THREAD_INFO=On'
+  topdir: '/opt/nordic/ncs/v3.4.3'
+  version: '1.5.0'

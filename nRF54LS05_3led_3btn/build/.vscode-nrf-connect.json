@@ -1,0 +1,17 @@
+{
+  "toolchainPath": "/opt/nordic/ncs/toolchains/fa36dcc52a",
+  "sdkPath": "/opt/nordic/ncs/v3.4.3",
+  "board": "nrf54ls05dk/nrf54ls05b/cpuapp",
+  "boardDir": "/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk",
+  "boardDirs": [
+    "/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk"
+  ],
+  "optimizations": "default",
+  "cmakeArgs": [],
+  "confFiles": [],
+  "buildDirectory": "build",
+  "kconfigFragments": [],
+  "snippets": [],
+  "dtcOverlays": [],
+  "extraDtcOverlays": []
+}

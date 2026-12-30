@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn-complete.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-build.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-configure.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-download.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-install.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-mkdir.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-patch.rule"
+		},
+		{
+			"file" : "/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"nRF54LS05_3led_3btn"
+		],
+		"name" : "nRF54LS05_3led_3btn"
+	}
+}

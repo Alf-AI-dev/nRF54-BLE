@@ -1,0 +1,27 @@
+# ninja log v7
+2	33	1798605593946202459	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-mkdir	1ba89c5678664a35
+2	33	1798605593946202459	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-mkdir	1ba89c5678664a35
+33	50	1798605593962793841	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-download	5ed93bf293ab2133
+33	50	1798605593962793841	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-download	5ed93bf293ab2133
+50	63	1798605593976291388	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-update	7e031e581fbb6b43
+50	63	1798605593976291388	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-update	7e031e581fbb6b43
+63	77	1798605593989820810	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-patch	ba25a7c7326e12fe
+63	77	1798605593989820810	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-patch	ba25a7c7326e12fe
+77	89	1798605594001800856	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-configure	2ac47f5cffd58f54
+77	89	1798605594001800856	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-configure	2ac47f5cffd58f54
+89	1855	1798605594002660607	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-build	d0a5012226b05453
+89	1855	1798605594002660607	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-build	d0a5012226b05453
+1855	1864	1798605595768868971	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-install	40acc37e9ec0d8fe
+1855	1864	1798605595768868971	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-install	40acc37e9ec0d8fe
+1864	1882	1798605595795478065	_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn-complete	902b46b647409f7
+1864	1882	1798605595795478065	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-done	902b46b647409f7
+1864	1882	1798605595795478065	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn-complete	902b46b647409f7
+1864	1882	1798605595795478065	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-done	902b46b647409f7
+2	29	1798605619626657885	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-build	d0a5012226b05453
+2	29	1798605619626657885	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-build	d0a5012226b05453
+29	37	1798605619654251146	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-install	40acc37e9ec0d8fe
+29	37	1798605619654251146	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-install	40acc37e9ec0d8fe
+37	54	1798605619678256000	_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn-complete	902b46b647409f7
+37	54	1798605619678256000	_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-done	902b46b647409f7
+37	54	1798605619678256000	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54LS05_3led_3btn-complete	902b46b647409f7
+37	54	1798605619678256000	/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/nRF54LS05_3led_3btn-prefix/src/nRF54LS05_3led_3btn-stamp/nRF54LS05_3led_3btn-done	902b46b647409f7

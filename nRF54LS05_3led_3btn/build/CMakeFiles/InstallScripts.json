@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/bootloader/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/firmware_loader/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/modules/nrf/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/modules/mcuboot/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/boards/cmake_install.cmake",
+		"/Users/alf-pc/STM32Cube/Projects/nRF54/nRF54LS05_3led_3btn/build/_sysbuild/sysbuild/images/soc/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

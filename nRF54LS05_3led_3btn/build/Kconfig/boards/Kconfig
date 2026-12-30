@@ -1,0 +1,4 @@
+# Load Zephyr board Kconfig descriptions.
+osource "/opt/nordic/ncs/v3.4.3/nrf/boards/nordic/nrf54ls05dk/Kconfig"
+config BOARD_REVISION_0_2_0
+	def_bool y
